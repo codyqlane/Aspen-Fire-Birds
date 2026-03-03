@@ -1,0 +1,111 @@
+,common_name,ebird_status,taxon_rank,inclusion.status,FR.detected,code,FR.survey.dets.for.included.spp
+1,Canada Goose,excl_taxa,23,excl_taxa,Never_in_FR,CANG,NA
+2,Mallard,excl_taxa,48,excl_taxa,Never_in_FR,MALL,NA
+3,Common Merganser,excl_taxa,80,excl_taxa,Y,COME,NA
+4,Ruffed Grouse,excl_taxa,119,excl_taxa,Y,RUGR,NA
+5,Dusky Grouse,excl_taxa,126,excl_taxa,Y,DUGR,NA
+6,Mourning Dove,INCLUDE,202,incl,Y,MODO,5
+7,Common Nighthawk,excl_taxa,233,excl_taxa,Y,CONI,NA
+8,Common Poorwill,excl_taxa,236,excl_taxa,Never_in_FR,COPO,NA
+9,White-throated Swift,INCLUDE,281,aug,Never_on_MR,WTSW,0
+10,Calliope Hummingbird,INCLUDE,346,incl,Y,CAHU,2
+11,Rufous Hummingbird,excl_range,347,excl_range,Never_in_FR,RUHU,NA
+12,Broad-tailed Hummingbird,INCLUDE,349,incl,Y,BTHU,27
+13,Sora,excl_taxa,428,excl_taxa,Y,SORA,NA
+14,Sandhill Crane,excl_taxa,449,excl_taxa,Y,SACR,NA
+15,Killdeer,INCLUDE,467,aug,Never_in_FR,KILL,0
+16,Long-billed Curlew,INCLUDE,486,aug,Never_in_FR,LBCU,0
+17,Wilson's Snipe,INCLUDE,528,incl,Y,WISN,4
+18,Spotted Sandpiper,INCLUDE,531,incl,Y,SPSA,1
+19,Double-crested Cormorant,excl_taxa,737,excl_taxa,Never_in_FR,DCCO,NA
+20,Great Blue Heron,excl_taxa,749,excl_taxa,Never_in_FR,GBHE,NA
+21,Turkey Vulture,excl_taxa,783,excl_taxa,Never_in_FR,TUVU,NA
+22,Osprey,excl_taxa,785,excl_taxa,Never_in_FR,OSPR,NA
+23,Sharp-shinned Hawk,excl_taxa,805,excl_taxa,Never_in_FR,SSHA,NA
+24,Cooper's Hawk,excl_taxa,806,excl_taxa,Never_in_FR,COHA,NA
+25,American Goshawk,excl_taxa,810,excl_taxa,Y,AGOS,NA
+26,Swainson's Hawk,excl_taxa,840,excl_taxa,Never_in_FR,SWHA,NA
+27,Red-tailed Hawk,excl_taxa,842,excl_taxa,Y,RTHA,NA
+28,Great Horned Owl,excl_taxa,864,excl_taxa,Never_in_FR,GHOW,NA
+29,Great Gray Owl,excl_taxa,882,excl_taxa,Never_in_FR,GGOW,NA
+30,Belted Kingfisher,INCLUDE,926,aug,Never_on_MR,BEKI,0
+31,Williamson's Sapsucker,INCLUDE,972,incl,Y,WISA,2
+32,Red-naped Sapsucker,INCLUDE,974,incl,Y,RNSA,31
+33,American Three-toed Woodpecker,INCLUDE,977,incl,Y,ATTW,13
+34,Black-backed Woodpecker,INCLUDE,978,incl,Y,BBWO,13
+35,Downy Woodpecker,INCLUDE,980,incl,Y,DOWO,2
+36,Hairy Woodpecker,INCLUDE,984,incl,Y,HAWO,44
+37,Northern Flicker,INCLUDE,996,incl,Y,NOFL,110
+38,American Kestrel,excl_taxa,1017,excl_taxa,Y,AMKE,NA
+39,Olive-sided Flycatcher,INCLUDE,1227,incl,Y,OSFL,85
+40,Western Wood-Pewee,INCLUDE,1231,incl,Y,WEWP,168
+41,Willow Flycatcher,INCLUDE,1241,incl,Y,WIFL,7
+42,Least Flycatcher,excl_range,1243,excl_range,Never_in_FR,LEFL,NA
+43,Hammond's Flycatcher,INCLUDE,1244,incl,Y,HAFL,35
+44,Dusky Flycatcher,INCLUDE,1246,incl,Y,DUFL,103
+45,Western Flycatcher,INCLUDE,1248,incl,Y,WEFL,4
+46,Say's Phoebe,excl_range,1254,excl_range,Never_in_FR,SAPH,NA
+47,Warbling Vireo,INCLUDE,1377,incl,Y,WAVI,161
+48,Canada Jay,INCLUDE,1390,incl,Y,CAJA,29
+49,Steller's Jay,INCLUDE,1407,incl,Y,STJA,13
+51,Clark's Nutcracker,INCLUDE,1416,incl,Y,CLNU,12
+50,Black-billed Magpie,INCLUDE,1417,incl,Y,BBMA,1
+52,American Crow,INCLUDE,1421,incl,Y,AMCR,1
+53,Common Raven,INCLUDE,1433,incl,Y,CORA,5
+54,Black-capped Chickadee,INCLUDE,1436,incl,Y,BCCH,1
+55,Mountain Chickadee,INCLUDE,1437,incl,Y,MOCH,89
+56,Tree Swallow,INCLUDE,1459,incl,Y,TRES,92
+57,Violet-green Swallow,INCLUDE,1461,incl,Y,VGSW,4
+58,Northern Rough-winged Swallow,INCLUDE,1467,aug,Never_in_FR,NRWS,0
+59,Barn Swallow,INCLUDE,1476,aug,Never_on_MR,BARS,0
+60,Cliff Swallow,INCLUDE,1479,incl,Y,CLSW,1
+61,Ruby-crowned Kinglet,INCLUDE,1500,incl,Y,RCKI,102
+62,Golden-crowned Kinglet,INCLUDE,1501,incl,Y,GCKI,1
+78,Cedar Waxwing,INCLUDE,1504,incl,Y,CEDW,2
+64,Red-breasted Nuthatch,INCLUDE,1514,incl,Y,RBNU,36
+63,White-breasted Nuthatch,INCLUDE,1515,incl,Y,WBNU,3
+66,Rock Wren,INCLUDE,1531,aug,Never_in_FR,ROWR,0
+65,Brown Creeper,INCLUDE,1519,incl,Y,BRCR,23
+68,Pacific Wren,INCLUDE,1575,aug,Never_on_MR,PAWR,0
+69,American Dipper,INCLUDE,1608,aug,Never_on_MR,AMDI,0
+70,European Starling,INCLUDE,1606,aug,Never_in_FR,EUST,0
+67,Northern House Wren,INCLUDE,1570,incl,Y,NHWR,270
+72,Sage Thrasher,INCLUDE,1601,aug,Never_in_FR,SATH,0
+71,Gray Catbird,INCLUDE,1585,incl,Y,GRCA,6
+73,Mountain Bluebird,INCLUDE,1611,incl,Y,MOBL,64
+74,Townsend's Solitaire,INCLUDE,1612,incl,Y,TOSO,3
+75,Swainson's Thrush,INCLUDE,1635,incl,Y,SWTH,21
+76,Hermit Thrush,INCLUDE,1636,incl,Y,HETH,21
+77,American Robin,INCLUDE,1657,incl,Y,AMRO,240
+79,Evening Grosbeak,INCLUDE,1738,aug,Never_in_FR,EVGR,0
+80,Pine Grosbeak,INCLUDE,1781,incl,Y,PIGR,9
+81,Cassin's Finch,INCLUDE,1789,incl,Y,CAFI,13
+82,Red Crossbill,INCLUDE,1795,incl,Y,RECR,13
+83,White-winged Crossbill,INCLUDE,1798,aug,Never_in_FR,WWCR,0
+84,Pine Siskin,INCLUDE,1801,incl,Y,PISI,221
+85,American Goldfinch,INCLUDE,1809,incl,Y,AGOL,10
+86,Chipping Sparrow,INCLUDE,1849,incl,Y,CHSP,115
+87,Brewer's Sparrow,INCLUDE,1853,aug,Never_in_FR,BRSP,0
+88,Fox Sparrow,INCLUDE,1861,incl,Y,FOSP,14
+89,Dark-eyed Junco,INCLUDE,1865,incl,Y,DEJU,338
+90,White-crowned Sparrow,INCLUDE,1869,incl,Y,WCSP,186
+91,Vesper Sparrow,INCLUDE,1876,incl,Y,VESP,1
+92,Savannah Sparrow,INCLUDE,1883,aug,Never_in_FR,SAVS,0
+93,Song Sparrow,INCLUDE,1885,incl,Y,SOSP,17
+94,Lincoln's Sparrow,INCLUDE,1886,incl,Y,LISP,174
+95,Green-tailed Towhee,INCLUDE,1901,incl,Y,GTTO,121
+96,Western Meadowlark,INCLUDE,1928,aug,Never_in_FR,WEME,0
+97,Bullock's Oriole,INCLUDE,1955,aug,Never_in_FR,BUOR,0
+98,Red-winged Blackbird,INCLUDE,1965,aug,Never_in_FR,RWBL,0
+99,Brown-headed Cowbird,INCLUDE,1972,incl,Y,BHCO,57
+100,Brewer's Blackbird,INCLUDE,1977,incl,Y,BRBL,1
+101,Common Grackle,INCLUDE,1978,aug,Never_in_FR,COGR,0
+102,Orange-crowned Warbler,INCLUDE,1999,incl,Y,OCWA,28
+103,MacGillivray's Warbler,INCLUDE,2007,incl,Y,MGWA,129
+104,Common Yellowthroat,INCLUDE,2015,aug,Never_in_FR,COYE,0
+105,Yellow Warbler,INCLUDE,2031,incl,Y,YEWA,69
+106,Yellow-rumped Warbler,INCLUDE,2038,incl,Y,YRWA,212
+107,Wilson's Warbler,INCLUDE,2063,incl,Y,WIWA,10
+108,Western Tanager,INCLUDE,2074,incl,Y,WETA,182
+109,Black-headed Grosbeak,INCLUDE,2091,incl,Y,BHGR,98
+110,Lazuli Bunting,INCLUDE,2098,incl,Y,LAZB,142

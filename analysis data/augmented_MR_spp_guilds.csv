@@ -1,0 +1,87 @@
+﻿common_name,taxon_rank,BirdCode,FR_det,Foraging.Guild,Nesting.Guild,Nest_Layer,Nest_Type,Source
+Mourning Dove,202,MODO,Y,OM,SH,SH,O,Saab
+White-throated Swift,281,WTSW,Never on MR,AI,CA*,CA*,O,BOW
+Calliope Hummingbird,346,CAHU,Y,NE,CA,CA,O,Saab
+Broad-tailed Hummingbird,349,BTHU,Y,NE,CA,CA,O,Saab
+Killdeer,467,KILL,INCLUDE,GI,GR,GR,O,BOW
+Long-billed Curlew,486,LBCU,Never in FR,OM,GR,GR,O,Saab
+Wilson's Snipe,528,WISN,Y,OM,GR,GR,O,Saab
+Spotted Sandpiper,531,SPSA,Y,OM,GR,GR,O,BOW
+Belted Kingfisher,926,BEKI,Never on MR,AQ,Cp*,GR,Cp*,BOW
+Williamson's Sapsucker,972,WISA,Y,OM,Cp,CA,Cp,Latif
+Red-naped Sapsucker,974,RNSA,Y,OM,Cp,CA,Cp,Latif
+American Three-toed Woodpecker,977,ATTW,Y,BI,Cp,CA,Cp,"Latif, Saab"
+Black-backed Woodpecker,978,BBWO,Y,BI,Cp,CA,Cp,"Latif, Saab"
+Downy Woodpecker,980,DOWO,Y,BI,Cp,CA,Cp,"Latif, Saab"
+Hairy Woodpecker,984,HAWO,Y,BI,Cp,CA,Cp,"Saab, Latif"
+Northern Flicker,996,NOFL,Y,OM,Cp,CA,Cp,Latif
+Olive-sided Flycatcher,1227,OSFL,Y,AI,CA,CA,O,Saab
+Western Wood-Pewee,1231,WEWP,Y,AI,CA,CA,O,Saab
+Willow Flycatcher,1241,WIFL,Y,AI,SH,SH,O ,Saab
+Hammond's Flycatcher,1244,HAFL,Y,AI,CA,CA,O,Saab
+Dusky Flycatcher,1246,DUFL,Y,AI,SH,SH,O,Saab
+Western Flycatcher,1248,WEFL,Y,AI,Cs*,CA,Cs*,Latif
+Warbling Vireo,1377,WAVI,Y,FI,CA,CA,O,Saab
+Canada Jay,1390,CAJA,Y,OM,CA,CA,O,Saab
+Steller's Jay,1407,STJA,Y,OM,CA,CA,O,Saab
+Clark's Nutcracker,1416,CLNU,Y,CSC,CA,CA,O,Latif
+Black-billed Magpie,1417,BBMA,Y,OM,CA,CA,O,Saab
+American Crow,1421,AMCR,Y,OM,CA,CA,O,Saab
+Common Raven,1433,CORA,Y,OM,CA,CA,O,Saab
+Black-capped Chickadee,1436,BCCH,Never in FR,FI,Cs,CA,Cs,"BOW, Saab"
+Mountain Chickadee,1437,MOCH,Y,FI,Cs,CA,Cs,"Latif, Saab"
+Tree Swallow,1459,TRES,Y,AI,Cs,CA,Cs,Latif
+Violet-green Swallow,1461,VGSW,Y,AI,Cs,CA,Cs,Latif
+Northern Rough-winged Swallow,1467,NRWS,Never in FR,AI,Cs*,GR,Cs*,BOW
+Barn Swallow,1476,BARS,Never on MR,AI,CA*,CA*,O,BOW
+Cliff Swallow,1479,CLSW,Y,AI,Cp*,CA*,Cp*,BOW
+Ruby-crowned Kinglet,1500,RCKI,Y,FI,CA,CA,O,Saab
+Golden-crowned Kinglet,1501,GCKI,Y,FI,CA,CA,O,Saab
+Cedar Waxwing,1504,CEDW,Y,FI,CA,CA,O,Saab
+Red-breasted Nuthatch,1514,RBNU,Y,BI,Cs,CA,Cs,"Latif, Saab"
+White-breasted Nuthatch,1515,WBNU,Y,BI,Cs,CA,Cs,"Latif, Saab"
+Brown Creeper,1519,BRCR,Y,BI,Cs,CA,Cs,"Latif, Saab"
+Rock Wren,1531,ROWR,Never in FR,GI,Cs*,GR,Cs*,Latif
+Northern House Wren,1570,NHWR,Y,GI,Cs,CA,Cs,Latif
+Pacific Wren,1575,PAWR,Never on MR,GI,Cs,CA,Cs,"Saab, BOW"
+Gray Catbird,1585,GRCA,Y,FI,SH,SH,O,Saab
+Sage Thrasher,1601,SATH,Never in FR,GI,SH,SH,O,Saab
+European Starling,1606,EUST,Y,GI,Cs,CA,Cs,"Saab, BOW"
+American Dipper,1608,AMDI,Never on MR,AQ,Cp*,GR,Cp*,BOW
+Mountain Bluebird,1611,MOBL,Y,AI,Cs,CA,Cs,Latif
+Townsend's Solitaire,1612,TOSO,Y,AI,GR,GR,O,Saab
+Swainson's Thrush,1635,SWTH,Y,FI,SH,SH,O,Saab
+Hermit Thrush,1636,HETH,Y,GI,SH,SH,O,Saab
+American Robin,1657,AMRO,Y,GI,CA,CA,O,Saab
+Evening Grosbeak,1738,EVGR,Never in FR,OM,CA,CA,O,Saab
+Pine Grosbeak,1781,PIGR,Y,OM,CA,CA,O,Saab
+Cassin's Finch,1789,CAFI,Y,OM,CA,CA,O,Saab
+Red Crossbill,1795,RECR,Y,CSC,CA,CA,O,Latif
+White-winged Crossbill,1798,WWCR,Never in FR,CSC,CA,CA,O,BOW
+Pine Siskin,1801,PISI,Y,OM,CA,CA,O,Saab
+American Goldfinch,1809,AGOL,Y,OM,SH,SH,O,Saab
+Chipping Sparrow,1849,CHSP,Y,OM,SH,SH,O,Saab
+Brewer's Sparrow,1853,BRSP,Y,OM,SH,SH,O,Saab
+Fox Sparrow,1861,FOSP,Y,OM,GR,GR,O,Saab
+Dark-eyed Junco,1865,DEJU,Y,OM,GR,GR,O,Saab
+White-crowned Sparrow,1869,WCSP,Y,OM,GR,GR,O,Saab
+Vesper Sparrow,1876,VESP,Y,OM,GR,GR,O,Saab
+Savannah Sparrow,1883,SAVS,Never in FR,OM,GR,GR,O,Saab
+Song Sparrow,1885,SOSP,Y,GI,SH,SH,O,Saab
+Lincoln's Sparrow,1886,LISP,Y,OM,GR,GR,O,Saab
+Green-tailed Towhee,1901,GTTO,Y,OM,SH,SH,O,Saab
+Western Meadowlark,1928,WEME,Never in FR,GI,GR,GR,O,Saab
+Bullock's Oriole,1955,BUOR,Never in FR,OM,CA,CA,P,Latif
+Red-winged Blackbird,1965,RWBL,Never in FR,OM,SH,SH,O,Saab
+Brown-headed Cowbird,1972,BHCO,Y,OM,n/a,n/a,n/a,Saab
+Brewer's Blackbird,1977,BRBL,Never in FR,OM,SH,SH,O,Saab
+Common Grackle,1978,COGR,Never in FR,OM,CA,CA,O,Saab
+Orange-crowned Warbler,1999,OCWA,Y,FI,GR,GR,O,Saab
+MacGillivray's Warbler,2007,MGWA,Y,FI,SH,SH,O,Saab
+Common Yellowthroat,2015,COYE,Never in FR,FI,SH,SH,O,Saab
+Yellow Warbler,2031,YEWA,Y,FI,SH,SH,O,Saab
+Yellow-rumped Warbler,2038,YRWA,Y,FI,CA,CA,O,Saab
+Wilson's Warbler,2063,WIWA,Y,FI,GR,GR,O,Saab
+Western Tanager,2074,WETA,Y,FI,CA,CA,O,Saab
+Black-headed Grosbeak,2091,BHGR,Y,OM,CA,CA,O,Latif
+Lazuli Bunting,2098,LAZB,Y,OM,SH,SH,O,Saab

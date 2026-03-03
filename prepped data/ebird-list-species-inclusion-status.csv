@@ -1,0 +1,514 @@
+﻿,common_name,status
+1,Emu ,exotic
+2,Fulvous Whistling-Duck ,exotic
+3,Bar-headed Goose ,exotic
+4,Emperor Goose ,excl_taxa
+5,Snow Goose ,excl_taxa
+6,Ross's Goose ,excl_taxa
+7,Graylag Goose ,exotic
+8,Swan Goose ,exotic
+9,Greater White-fronted Goose ,excl_taxa
+10,Brant ,excl_taxa
+11,Barnacle Goose ,excl_taxa
+12,Cackling Goose ,excl_taxa
+13,Canada Goose ,excl_taxa
+14,Mute Swan ,excl_taxa
+15,Trumpeter Swan ,excl_taxa
+16,Tundra Swan ,excl_taxa
+17,Whooper Swan ,exotic
+18,Egyptian Goose ,exotic
+19,Ruddy Shelduck ,exotic
+20,Common Shelduck ,exotic
+21,Muscovy Duck ,exotic
+22,Wood Duck ,excl_taxa
+23,Mandarin Duck ,exotic
+24,Baikal Teal ,excl_taxa
+25,Garganey ,excl_taxa
+26,Blue-winged Teal ,excl_taxa
+27,Cinnamon Teal ,excl_taxa
+28,Northern Shoveler ,excl_taxa
+29,Gadwall ,excl_taxa
+30,Eurasian Wigeon ,excl_taxa
+31,American Wigeon ,excl_taxa
+32,Mallard ,excl_taxa
+33,Mexican Duck ,excl_taxa
+34,American Black Duck ,excl_taxa
+35,Mottled Duck ,excl_taxa
+36,Northern Pintail ,excl_taxa
+37,Green-winged Teal ,excl_taxa
+38,Canvasback ,excl_taxa
+39,Redhead ,excl_taxa
+40,Ring-necked Duck ,excl_taxa
+41,Tufted Duck ,excl_taxa
+42,Greater Scaup ,excl_taxa
+43,Lesser Scaup ,excl_taxa
+44,King Eider ,excl_taxa
+45,Harlequin Duck ,excl_taxa
+46,Surf Scoter ,excl_taxa
+47,White-winged Scoter ,excl_taxa
+48,Stejneger's Scoter ,excl_taxa
+49,Black Scoter ,excl_taxa
+50,Long-tailed Duck ,excl_taxa
+51,Bufflehead ,excl_taxa
+52,Common Goldeneye ,excl_taxa
+53,Barrow's Goldeneye ,excl_taxa
+54,Hooded Merganser ,excl_taxa
+55,Common Merganser ,excl_taxa
+56,Red-breasted Merganser ,excl_taxa
+57,Ruddy Duck ,excl_taxa
+58,Helmeted Guineafowl ,exotic
+59,Mountain Quail ,excl_taxa
+60,Northern Bobwhite ,exotic
+61,Scaled Quail ,exotic
+62,California Quail ,excl_taxa
+63,Gambel's Quail ,excl_taxa
+64,Wild Turkey ,excl_taxa
+65,Ruffed Grouse ,excl_taxa
+66,Greater Sage-Grouse ,excl_taxa
+67,Dusky Grouse ,excl_taxa
+68,Sharp-tailed Grouse ,excl_taxa
+69,White-tailed Ptarmigan ,excl_taxa
+70,Spruce Grouse ,excl_taxa
+71,Gray Partridge ,excl_taxa
+72,Golden Pheasant ,exotic
+73,Ring-necked Pheasant ,excl_taxa
+74,Green Pheasant ,exotic
+75,Indian Peafowl ,exotic
+76,Red Junglefowl ,exotic
+77,Red-legged Partridge ,exotic
+78,Chukar ,excl_taxa
+79,Chilean Flamingo ,exotic
+80,Pied-billed Grebe ,excl_taxa
+81,Horned Grebe ,excl_taxa
+82,Red-necked Grebe ,excl_taxa
+83,Eared Grebe ,excl_taxa
+84,Western Grebe ,excl_taxa
+85,Clark's Grebe ,excl_taxa
+86,Rock Pigeon ,excl_range
+87,Band-tailed Pigeon ,excl_range
+88,Eurasian Collared-Dove ,excl_range
+89,African Collared-Dove ,exotic
+90,Inca Dove ,excl_range
+91,White-winged Dove ,excl_range
+92,Mourning Dove ,INCLUDE
+93,Groove-billed Ani ,excl_range
+94,Yellow-billed Cuckoo ,excl_range
+95,Black-billed Cuckoo ,excl_range
+96,Lesser Nighthawk ,excl_taxa
+97,Common Nighthawk ,excl_taxa
+98,Common Poorwill ,excl_taxa
+99,Black Swift ,excl_range
+100,Chimney Swift ,excl_range
+101,Vaux's Swift ,excl_range
+102,White-throated Swift ,INCLUDE
+103,Rivoli's Hummingbird ,excl_range
+104,Ruby-throated Hummingbird ,excl_range
+105,Black-chinned Hummingbird ,excl_range
+106,Anna's Hummingbird ,excl_range
+107,Costa's Hummingbird ,excl_range
+108,Calliope Hummingbird ,INCLUDE
+109,Rufous Hummingbird ,excl_range
+110,Broad-tailed Hummingbird ,INCLUDE
+111,Broad-billed Hummingbird ,excl_range
+112,Virginia Rail ,excl_taxa
+113,Sora ,excl_taxa
+114,Common Gallinule ,excl_taxa
+115,American Coot ,excl_taxa
+116,Purple Gallinule ,excl_taxa
+117,Yellow Rail ,excl_taxa
+118,Black Rail ,excl_taxa
+119,Sandhill Crane ,excl_taxa
+120,Common Crane ,excl_taxa
+121,Hooded Crane ,excl_taxa
+122,Whooping Crane ,excl_taxa
+123,Black-necked Stilt ,excl_range
+124,American Avocet ,excl_range
+125,American Oystercatcher ,excl_range
+126,Black-bellied Plover ,excl_range
+127,American Golden-Plover ,excl_range
+128,Pacific Golden-Plover ,excl_range
+129,Killdeer ,INCLUDE
+130,Semipalmated Plover ,excl_range
+131,Piping Plover ,excl_range
+132,Mountain Plover ,excl_range
+133,Snowy Plover ,excl_range
+134,Upland Sandpiper ,excl_range
+135,Whimbrel ,excl_range
+136,Long-billed Curlew ,INCLUDE
+137,Hudsonian Godwit ,excl_range
+138,Marbled Godwit ,excl_range
+139,Short-billed Dowitcher ,excl_range
+140,Long-billed Dowitcher ,excl_range
+141,American Woodcock ,excl_range
+142,Wilson's Snipe ,INCLUDE
+143,Wilson's Phalarope ,excl_range
+144,Red Phalarope ,excl_range
+145,Red-necked Phalarope ,excl_range
+146,Spotted Sandpiper ,INCLUDE
+147,Solitary Sandpiper ,excl_range
+148,Wood Sandpiper ,excl_range
+149,Lesser Yellowlegs ,excl_range
+150,Willet ,excl_range
+151,Greater Yellowlegs ,excl_range
+152,Ruddy Turnstone ,excl_range
+153,Red Knot ,excl_range
+154,Ruff ,excl_range
+155,Sharp-tailed Sandpiper ,excl_range
+156,Curlew Sandpiper ,excl_range
+157,Stilt Sandpiper ,excl_range
+158,Buff-breasted Sandpiper ,excl_range
+159,Sanderling ,excl_range
+160,Dunlin ,excl_range
+161,Purple Sandpiper ,excl_range
+162,Baird's Sandpiper ,excl_range
+163,White-rumped Sandpiper ,excl_range
+164,Least Sandpiper ,excl_range
+165,Pectoral Sandpiper ,excl_range
+166,Western Sandpiper ,excl_range
+167,Semipalmated Sandpiper ,excl_range
+168,Long-tailed Jaeger ,excl_range
+169,Parasitic Jaeger ,excl_range
+170,Pomarine Jaeger ,excl_range
+171,Long-billed Murrelet ,excl_range
+172,Ancient Murrelet ,excl_range
+173,Little Gull ,excl_range
+174,Ross's Gull ,excl_range
+175,Black-legged Kittiwake ,excl_range
+176,Ivory Gull ,excl_range
+177,Sabine's Gull ,excl_range
+178,Bonaparte's Gull ,excl_range
+179,Black-headed Gull ,excl_range
+180,Laughing Gull ,excl_range
+181,Franklin's Gull ,excl_range
+182,Heermann's Gull ,excl_range
+183,Short-billed Gull ,excl_range
+184,Ring-billed Gull ,excl_range
+185,Western Gull ,excl_range
+186,Herring Gull ,excl_range
+187,Great Black-backed Gull ,excl_range
+188,Glaucous Gull ,excl_range
+189,Lesser Black-backed Gull ,excl_range
+190,California Gull ,excl_range
+191,Glaucous-winged Gull ,excl_range
+192,Slaty-backed Gull ,excl_range
+193,Iceland Gull ,excl_range
+194,Least Tern ,excl_range
+195,Caspian Tern ,excl_range
+196,Black Tern ,excl_range
+197,Forster's Tern ,excl_range
+198,Arctic Tern ,excl_range
+199,Common Tern ,excl_range
+200,Red-throated Loon ,excl_taxa
+201,Pacific Loon ,excl_taxa
+202,Common Loon ,excl_taxa
+203,Yellow-billed Loon ,excl_taxa
+204,Streaked Shearwater ,excl_taxa
+205,Manx Shearwater ,excl_taxa
+206,Wood Stork ,excl_taxa
+207,Lesser Frigatebird ,excl_taxa
+208,Double-crested Cormorant ,excl_taxa
+209,Neotropic Cormorant ,excl_taxa
+210,American White Pelican ,excl_taxa
+211,Brown Pelican ,excl_taxa
+212,American Bittern ,excl_taxa
+213,Least Bittern ,excl_taxa
+214,Yellow-crowned Night Heron ,excl_taxa
+215,Black-crowned Night Heron ,excl_taxa
+216,Little Blue Heron ,excl_taxa
+217,Tricolored Heron ,excl_taxa
+218,Reddish Egret ,excl_taxa
+219,Snowy Egret ,excl_taxa
+220,Green Heron ,excl_taxa
+221,Western Cattle Egret ,excl_taxa
+222,Great Egret ,excl_taxa
+223,Great Blue Heron ,excl_taxa
+224,White Ibis ,excl_taxa
+225,Glossy Ibis ,excl_taxa
+226,White-faced Ibis ,excl_taxa
+227,California Condor ,excl_taxa
+228,Black Vulture ,excl_taxa
+229,Turkey Vulture ,excl_taxa
+230,Osprey ,excl_taxa
+231,White-tailed Kite ,excl_taxa
+232,Swallow-tailed Kite ,excl_taxa
+233,Golden Eagle ,excl_taxa
+234,Mississippi Kite ,excl_taxa
+235,Northern Harrier ,excl_taxa
+236,Sharp-shinned Hawk ,excl_taxa
+237,Cooper's Hawk ,excl_taxa
+238,American Goshawk ,excl_taxa
+239,Bald Eagle ,excl_taxa
+240,Harris's Hawk ,exotic
+241,Red-shouldered Hawk ,excl_taxa
+242,Broad-winged Hawk ,excl_taxa
+243,Swainson's Hawk ,excl_taxa
+244,Red-tailed Hawk ,excl_taxa
+245,Rough-legged Hawk ,excl_taxa
+246,Ferruginous Hawk ,excl_taxa
+247,Barn Owl ,excl_taxa
+248,Flammulated Owl ,excl_taxa
+249,Western Screech-Owl ,excl_taxa
+250,Eastern Screech-Owl ,excl_taxa
+251,Snowy Owl ,excl_taxa
+252,Great Horned Owl ,excl_taxa
+253,Northern Hawk Owl ,excl_taxa
+254,Northern Pygmy-Owl ,excl_taxa
+255,Burrowing Owl ,excl_taxa
+256,Barred Owl ,excl_taxa
+257,Great Gray Owl ,excl_taxa
+258,Long-eared Owl ,excl_taxa
+259,Short-eared Owl ,excl_taxa
+260,Boreal Owl ,excl_taxa
+261,Northern Saw-whet Owl ,excl_taxa
+262,Belted Kingfisher ,INCLUDE
+263,Williamson's Sapsucker ,INCLUDE
+264,Yellow-bellied Sapsucker ,excl_range
+265,Red-naped Sapsucker ,INCLUDE
+266,Red-breasted Sapsucker ,excl_range
+267,Lewis's Woodpecker ,excl_range
+268,Red-headed Woodpecker ,excl_range
+269,Acorn Woodpecker ,excl_range
+270,Red-bellied Woodpecker ,excl_range
+271,American Three-toed Woodpecker ,INCLUDE
+272,Black-backed Woodpecker ,INCLUDE
+273,Downy Woodpecker ,INCLUDE
+274,Hairy Woodpecker ,INCLUDE
+275,White-headed Woodpecker ,excl_range
+276,Pileated Woodpecker ,excl_range
+277,Northern Flicker ,INCLUDE
+278,Crested Caracara ,excl_taxa
+279,American Kestrel ,excl_taxa
+280,Merlin ,excl_taxa
+281,Gyrfalcon ,excl_taxa
+282,Peregrine Falcon ,excl_taxa
+283,Prairie Falcon ,excl_taxa
+284,Cockatiel ,exotic
+285,Budgerigar ,exotic
+286,Yellow-collared Lovebird ,exotic
+287,Scarlet Macaw ,exotic
+288,Olive-sided Flycatcher ,INCLUDE
+289,Western Wood-Pewee ,INCLUDE
+290,Eastern Wood-Pewee ,excl_range
+291,Yellow-bellied Flycatcher ,excl_range
+292,Alder Flycatcher ,excl_range
+293,Willow Flycatcher ,INCLUDE
+294,Least Flycatcher ,excl_range
+295,Hammond's Flycatcher ,INCLUDE
+296,Gray Flycatcher ,excl_range
+297,Dusky Flycatcher ,INCLUDE
+298,Western Flycatcher ,INCLUDE
+299,Black Phoebe ,excl_range
+300,Eastern Phoebe ,excl_range
+301,Say's Phoebe ,excl_range
+302,Vermilion Flycatcher ,excl_range
+303,Ash-throated Flycatcher ,excl_range
+304,Great Crested Flycatcher ,excl_range
+305,Tropical Kingbird ,excl_range
+306,Cassin's Kingbird ,excl_range
+307,Western Kingbird ,excl_range
+308,Eastern Kingbird ,excl_range
+309,Scissor-tailed Flycatcher ,excl_range
+310,Fork-tailed Flycatcher ,excl_range
+311,White-eyed Vireo ,excl_range
+312,Bell's Vireo ,excl_range
+313,Gray Vireo ,excl_range
+314,Yellow-throated Vireo ,excl_range
+315,Cassin's Vireo ,excl_range
+316,Blue-headed Vireo ,excl_range
+317,Plumbeous Vireo ,excl_range
+318,Philadelphia Vireo ,excl_range
+319,Warbling Vireo ,INCLUDE
+320,Red-eyed Vireo ,excl_range
+321,Loggerhead Shrike ,excl_range
+322,Northern Shrike ,excl_range
+323,Canada Jay ,INCLUDE
+324,Pinyon Jay ,excl_range
+325,Steller's Jay ,INCLUDE
+326,Blue Jay ,excl_range
+327,California Scrub-Jay ,excl_range
+328,Woodhouse's Scrub-Jay ,excl_range
+329,Black-billed Magpie ,INCLUDE
+330,Clark's Nutcracker ,INCLUDE
+331,American Crow ,INCLUDE
+332,Common Raven ,INCLUDE
+333,Black-capped Chickadee ,INCLUDE
+334,Mountain Chickadee ,INCLUDE
+335,Chestnut-backed Chickadee ,excl_range
+336,Boreal Chickadee ,excl_range
+337,Juniper Titmouse ,excl_range
+338,Horned Lark ,excl_range
+339,Bank Swallow ,excl_range
+340,Tree Swallow ,INCLUDE
+341,Violet-green Swallow ,INCLUDE
+342,Purple Martin ,excl_range
+343,Northern Rough-winged Swallow ,INCLUDE
+344,Barn Swallow ,INCLUDE
+345,Cliff Swallow ,INCLUDE
+346,Bushtit ,excl_range
+347,Ruby-crowned Kinglet ,INCLUDE
+348,Golden-crowned Kinglet ,INCLUDE
+349,White-breasted Nuthatch ,INCLUDE
+350,Pygmy Nuthatch ,excl_range
+351,Red-breasted Nuthatch ,INCLUDE
+352,Brown Creeper ,INCLUDE
+353,Blue-gray Gnatcatcher ,excl_range
+354,Rock Wren ,INCLUDE
+355,Canyon Wren ,excl_range
+356,House Wren ,INCLUDE
+357,Pacific Wren ,INCLUDE
+358,Winter Wren ,excl_range
+359,Sedge Wren ,excl_range
+360,Marsh Wren ,excl_range
+361,Carolina Wren ,excl_range
+362,Bewick's Wren ,excl_range
+363,American Dipper ,INCLUDE
+364,European Starling ,INCLUDE
+365,Gray Catbird ,INCLUDE
+366,Curve-billed Thrasher ,excl_range
+367,Brown Thrasher ,excl_range
+368,Sage Thrasher ,INCLUDE
+369,Northern Mockingbird ,excl_range
+370,Eastern Bluebird ,excl_range
+371,Western Bluebird ,excl_range
+372,Mountain Bluebird ,INCLUDE
+373,Townsend's Solitaire ,INCLUDE
+374,Varied Thrush ,excl_range
+375,Veery ,excl_range
+376,Gray-cheeked Thrush ,excl_range
+377,Swainson's Thrush ,INCLUDE
+378,Hermit Thrush ,INCLUDE
+379,Wood Thrush ,excl_range
+380,American Robin ,INCLUDE
+381,Fieldfare ,excl_range
+382,Red-flanked Bluetail ,excl_range
+383,Bohemian Waxwing ,excl_range
+384,Cedar Waxwing ,INCLUDE
+385,Phainopepla ,excl_range
+386,Zebra Finch ,exotic
+387,Siberian Accentor ,excl_range
+388,House Sparrow ,excl_range
+389,American Pipit ,excl_range
+390,Sprague's Pipit ,excl_range
+391,Brambling ,excl_range
+392,Evening Grosbeak ,INCLUDE
+393,Pine Grosbeak ,INCLUDE
+394,Gray-crowned Rosy-Finch ,excl_range
+395,Black Rosy-Finch ,excl_range
+396,Brown-capped Rosy-Finch ,excl_range
+397,House Finch ,excl_range
+398,Purple Finch ,excl_range
+399,Cassin's Finch ,INCLUDE
+400,Common Redpoll ,excl_range
+401,Hoary Redpoll ,excl_range
+402,Red Crossbill ,INCLUDE
+403,Cassia Crossbill ,excl_range
+404,White-winged Crossbill ,INCLUDE
+405,European Goldfinch ,exotic
+406,Pine Siskin ,INCLUDE
+407,Lesser Goldfinch ,excl_range
+408,Lawrence's Goldfinch ,excl_range
+409,American Goldfinch ,INCLUDE
+410,Lapland Longspur ,excl_range
+411,Chestnut-collared Longspur ,excl_range
+412,Smith's Longspur ,excl_range
+413,Thick-billed Longspur ,excl_range
+414,Snow Bunting ,excl_range
+415,Cassin's Sparrow ,excl_range
+416,Grasshopper Sparrow ,excl_range
+417,Chipping Sparrow ,INCLUDE
+418,Clay-colored Sparrow ,excl_range
+419,Field Sparrow ,excl_range
+420,Brewer's Sparrow ,INCLUDE
+421,Black-throated Sparrow ,excl_range
+422,Lark Sparrow ,excl_range
+423,Lark Bunting ,excl_range
+424,American Tree Sparrow ,excl_range
+425,Fox Sparrow ,INCLUDE
+426,Dark-eyed Junco ,INCLUDE
+427,White-crowned Sparrow ,INCLUDE
+428,Golden-crowned Sparrow ,excl_range
+429,Harris's Sparrow ,excl_range
+430,White-throated Sparrow ,excl_range
+431,Sagebrush Sparrow ,excl_range
+432,Vesper Sparrow ,INCLUDE
+433,LeConte's Sparrow ,excl_range
+434,Nelson's Sparrow ,excl_range
+435,Savannah Sparrow ,INCLUDE
+436,Baird's Sparrow ,excl_range
+437,Song Sparrow ,INCLUDE
+438,Lincoln's Sparrow ,INCLUDE
+439,Swamp Sparrow ,excl_range
+440,Green-tailed Towhee ,INCLUDE
+441,Spotted Towhee ,excl_range
+442,Eastern Towhee ,excl_range
+443,Yellow-breasted Chat ,excl_range
+444,Yellow-headed Blackbird ,excl_range
+445,Bobolink ,excl_range
+446,Western Meadowlark ,INCLUDE
+447,Eastern Meadowlark ,excl_range
+448,Orchard Oriole ,excl_range
+449,Hooded Oriole ,excl_range
+450,Bullock's Oriole ,INCLUDE
+451,Baltimore Oriole ,excl_range
+452,Scott's Oriole ,excl_range
+453,Red-winged Blackbird ,INCLUDE
+454,Tricolored Blackbird ,excl_range
+455,Brown-headed Cowbird ,INCLUDE
+456,Rusty Blackbird ,excl_range
+457,Brewer's Blackbird ,INCLUDE
+458,Common Grackle ,INCLUDE
+459,Great-tailed Grackle ,excl_range
+460,Ovenbird ,excl_range
+461,Worm-eating Warbler ,excl_range
+462,Louisiana Waterthrush ,excl_range
+463,Northern Waterthrush ,excl_range
+464,Golden-winged Warbler ,excl_range
+465,Blue-winged Warbler ,excl_range
+466,Black-and-white Warbler ,excl_range
+467,Prothonotary Warbler ,excl_range
+468,Tennessee Warbler ,excl_range
+469,Orange-crowned Warbler ,INCLUDE
+470,Lucy's Warbler ,excl_range
+471,Nashville Warbler ,excl_range
+472,Virginia's Warbler ,excl_range
+473,Connecticut Warbler ,excl_range
+474,MacGillivray's Warbler ,INCLUDE
+475,Mourning Warbler ,excl_range
+476,Kentucky Warbler ,excl_range
+477,Common Yellowthroat ,INCLUDE
+478,Hooded Warbler ,excl_range
+479,American Redstart ,excl_range
+480,Cape May Warbler ,excl_range
+481,Northern Parula ,excl_range
+482,Magnolia Warbler ,excl_range
+483,Bay-breasted Warbler ,excl_range
+484,Blackburnian Warbler ,excl_range
+485,Yellow Warbler ,INCLUDE
+486,Chestnut-sided Warbler ,excl_range
+487,Blackpoll Warbler ,excl_range
+488,Black-throated Blue Warbler ,excl_range
+489,Palm Warbler ,excl_range
+490,Pine Warbler ,excl_range
+491,Yellow-rumped Warbler ,INCLUDE
+492,Yellow-throated Warbler ,excl_range
+493,Prairie Warbler ,excl_range
+494,Black-throated Gray Warbler ,excl_range
+495,Townsend's Warbler ,excl_range
+496,Hermit Warbler ,excl_range
+497,Black-throated Green Warbler ,excl_range
+498,Canada Warbler ,excl_range
+499,Wilson's Warbler ,INCLUDE
+500,Red-faced Warbler ,excl_range
+501,Summer Tanager ,excl_range
+502,Scarlet Tanager ,excl_range
+503,Western Tanager ,INCLUDE
+504,Northern Cardinal ,excl_range
+505,Pyrrhuloxia ,excl_range
+506,Yellow Grosbeak ,excl_range
+507,Rose-breasted Grosbeak ,excl_range
+508,Black-headed Grosbeak ,INCLUDE
+509,Blue Grosbeak ,excl_range
+510,Lazuli Bunting ,INCLUDE
+511,Indigo Bunting ,excl_range
+512,Painted Bunting ,excl_range
+513,Dickcissel ,excl_range
